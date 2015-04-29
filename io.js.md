@@ -35,3 +35,11 @@ And then, watch on the files change so the browser is automatically refreshed:
 $ gulp watch
 
 ```
+
+# Testing
+
+```
+
+$ npm run test-server
+
+```
