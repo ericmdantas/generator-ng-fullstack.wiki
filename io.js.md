@@ -2,7 +2,7 @@
 
 You'll need [io.js](https://github.com/iojs/io.js) installed. So, [please do it](https://iojs.org/en/index.html).
 
-## Dependencies
+# Dependencies
 
 You'll need to install globally the following modules:
 
@@ -18,7 +18,7 @@ $ npm i -g istanbul mocha babel gulp-cli
 
 ```
 
-## Starting the server
+# Starting the server
 
 ```
 
