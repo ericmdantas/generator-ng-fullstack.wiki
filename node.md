@@ -20,12 +20,13 @@ $ npm i -g istanbul mocha babel gulp-cli
 
 # Getting started
 
+## build for development and watch your files: 
+
 ```
 $ gulp
-
 ```
 
-Then in another terminal:
+## start the server:
 
 ```
 $ npm start
