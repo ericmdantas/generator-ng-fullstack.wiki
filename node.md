@@ -1,6 +1,6 @@
-# Using io.js.
+# Using node
 
-You'll need [io.js](https://github.com/iojs/io.js) installed. So, [please do it](https://iojs.org/en/index.html).
+You'll need [node](https://github.com/nodejs/node) installed. So, [please do it](https://nodejs.org/).
 
 # Dependencies
 
@@ -22,8 +22,13 @@ $ npm i -g istanbul mocha babel gulp-cli
 
 ```
 $ gulp
-$ npm start
 
+```
+
+Then in another terminal:
+
+```
+$ npm start
 ```
 
 # Testing
