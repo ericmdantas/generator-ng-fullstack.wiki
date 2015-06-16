@@ -56,7 +56,7 @@ After running ```yo ng-fullstack```, you'll get:
 
 ```
 
-For specific info on [io.js](https://github.com/ericmdantas/generator-ng-fullstack/wiki/io.js) and [Go](https://github.com/ericmdantas/generator-ng-fullstack/wiki/Go), check their pages.
+For specific info on [node](https://github.com/ericmdantas/generator-ng-fullstack/wiki/node) and [Go](https://github.com/ericmdantas/generator-ng-fullstack/wiki/Go), check their pages.
 
 __
 
@@ -73,7 +73,7 @@ $ yo ng-fullstack
 
 # do I need anything?
 
-In case you're using io.js: [read this](https://github.com/ericmdantas/generator-ng-fullstack/wiki/io.js).
+In case you're using node: [read this](https://github.com/ericmdantas/generator-ng-fullstack/wiki/node).
 
 In case you're using Go: [read that](https://github.com/ericmdantas/generator-ng-fullstack/wiki/Go).
 
@@ -81,7 +81,7 @@ In case you're using Go: [read that](https://github.com/ericmdantas/generator-ng
 
 # anything else?
 
-Check [io.js dependencies](https://github.com/ericmdantas/generator-ng-fullstack/wiki/io.js) installations.
+Check [io.js dependencies](https://github.com/ericmdantas/generator-ng-fullstack/wiki/node) installations.
 
 Check [Go dependencies](https://github.com/ericmdantas/generator-ng-fullstack/wiki/Go) installations.
 
@@ -93,7 +93,7 @@ Nope. But it'd be good if you had accounts on both [Travis CI](https://travis-ci
 
 # alright, what now?
 
-Either start the server using [io.js](https://github.com/ericmdantas/generator-ng-fullstack/wiki/io.js).
+Either start the server using [node](https://github.com/ericmdantas/generator-ng-fullstack/wiki/node).
 
 Or start it using [Go](https://github.com/ericmdantas/generator-ng-fullstack/wiki/Go).
 
