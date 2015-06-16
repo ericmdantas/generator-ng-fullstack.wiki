@@ -19,7 +19,7 @@ In case you're using Go: [read that](https://github.com/ericmdantas/generator-ng
 
 # anything else?
 
-Check [io.js dependencies](https://github.com/ericmdantas/generator-ng-fullstack/wiki/node) installations.
+Check [node dependencies](https://github.com/ericmdantas/generator-ng-fullstack/wiki/node) installations.
 
 Check [Go dependencies](https://github.com/ericmdantas/generator-ng-fullstack/wiki/Go) installations.
 
@@ -218,7 +218,7 @@ $ yo ng-fullstack:endpoint skate --feature skateboard
 
 ```
 
-This will create (io.js):
+This will create (node):
 
 ```
 server/api/skateboard/controller/skate.controller.js 
@@ -272,7 +272,7 @@ $ gulp test_client
 
 ```
 
-Server (io.js):
+Server (node):
 
 ```
 
