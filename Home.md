@@ -54,42 +54,31 @@ This will create the structure above.
 ### component:
 ```
 
-$ yo ng-fullstack:component user
+$ yo ng-fullstack:component user --feature person
 
 ```
 
 This will create:
 
 ``` 
-client/dev/components/user/user.js
-client/dev/components/user/user.html 
+client/dev/person/components/user.ts
+client/dev/person/components/user.html 
+tests/client/person/components/user_test.ts 
 ```
-
-and
-
-```
-tests/client/component/user/user_test.js 
-```
-
 
 
 ### controller:
 ```
 
-$ yo ng-fullstack:controller Doctor --feature doctor
+$ yo ng-fullstack:controller doctor --feature medic
 
 ```
 
 This will create:
 
 ``` 
-client/dev/js/doctor/controller/doctor.controller.js 
-```
-
-and
-
-```
-tests/client/doctor/controller/doctor.controller_test.js 
+client/dev/medic/controllers/doctor.js 
+tests/client/medic/controllers/doctor_test.js 
 ```
 
 
@@ -104,13 +93,8 @@ $ yo ng-fullstack:directive i-toggle-stuff --feature common
 This will create:
 
 ``` 
-client/dev/js/common/directive/i-toggle-stuff.directive.js 
-```
-
-and
-
-``` 
-tests/client/common/directive/i-toggle-stuff.directive_test.js 
+client/dev/common/directives/i-toggle-stuff.js 
+tests/client/common/directives/i-toggle-stuff_test.js 
 ```
 
 
@@ -118,20 +102,15 @@ tests/client/common/directive/i-toggle-stuff.directive_test.js
 
 ```
 
-$ yo ng-fullstack:service HttpParser --feature lib
+$ yo ng-fullstack:service http-parser --feature lib
 
 ```
 
 This will create:
 
 ``` 
-client/dev/js/lib/service/HttpParser.service.js 
-```
-
-and
-
-```
-tests/client/lib/service/HttpParser.service_test.js 
+client/dev/lib/services/http-parser.js 
+tests/client/lib/services/http-parser_test.js 
 ```
 
 
@@ -146,13 +125,8 @@ $ yo ng-fullstack:filter myFilter --feature common
 This will create:
 
 ``` 
-client/dev/js/common/filter/myFilter.filter.js 
-```
-
-and
-
-```
-tests/client/common/filter/myFilter.filter_test.js 
+client/dev/common/filters/myFilter.js 
+tests/client/common/filters/myFilter_test.js 
 ```
 
 
@@ -161,20 +135,15 @@ tests/client/common/filter/myFilter.filter_test.js
 
 ```
 
-$ yo ng-fullstack:factory Student --feature student
+$ yo ng-fullstack:factory student --feature school
 
 ```
 
 This will create:
 
 ``` 
-client/dev/js/student/factory/Student.factory.js 
-```
-
-and
-
-``` 
-tests/client/student/factory/Studet.factory_test.js 
+client/dev/school/factory/student.js 
+tests/client/school/factory/student_test.js 
 ```
 
 
@@ -182,14 +151,14 @@ tests/client/student/factory/Studet.factory_test.js
 
 ```
 
-$ yo ng-fullstack:resource Clazz --feature clazz
+$ yo ng-fullstack:resource clazz --feature clazz
 
 ```
 
 This will create:
 
 ``` 
-client/dev/js/clazz/resource/Clazz.resource.js 
+client/dev/clazz/resource/clazz.js 
 ```
 
 
@@ -197,14 +166,14 @@ client/dev/js/clazz/resource/Clazz.resource.js
 
 ```
 
-$ yo ng-fullstack:decorator qExtender --feature next-q
+$ yo ng-fullstack:decorator q-extender --feature next-q
 
 ```
 
 This will create:
 
 ``` 
-client/dev/js/next-q/decorator/qExtender.decorator.js 
+client/dev/next-q/decorator/q-extender.js 
 ```
 
 
@@ -221,22 +190,11 @@ $ yo ng-fullstack:endpoint skate --feature skateboard
 This will create (node):
 
 ```
-server/api/skateboard/controller/skate.controller.js 
-
-server/api/skateboard/route/skate.route.js 
-
-server/api/skateboard/dao/skate.dao.js 
-
-server/api/skateboard/model/skate.model.js 
-
-```
-
-
-and
-
-
-``` 
-tests/server/skateboard/dao/skate.dao_test.js 
+server/api/skateboard/controller/skate-controller.js 
+server/api/skateboard/route/skate-route.js 
+server/api/skateboard/dao/skate-dao.js 
+server/api/skateboard/model/skate-model.js 
+tests/server/skateboard/dao/skate-dao_test.js 
 ```
 
 And for Go:
@@ -244,21 +202,13 @@ And for Go:
 
 ```
 server/api/skateboard/controller/skatecontroller.go
-
 server/api/skateboard/controller/skatecontroller_test.go 
-
 server/api/skateboard/route/skateroute.go 
-
 server/api/skateboard/route/skateroute_test.go
-
 server/api/skateboard/dao/skatedao.go 
-
 server/api/skateboard/dao/skatedao_test.go
-
 server/api/skateboard/model/skatemodel.go
-
 server/api/skateboard/model/skatemodel_test.go 
-
 ```
 
 
@@ -268,7 +218,7 @@ Client:
 
 ```
 
-$ gulp test_client
+$ gulp test-client
 
 ```
 
@@ -322,41 +272,37 @@ After running ```yo ng-fullstack```, you'll get:
 ```
 ├── client
 │    └── dev
-│        ├── js 
-│        ├── components 
-│        ├── css
-│        ├── partials
-│        └── imgs
+│        └── todo 
+│            ├── components 
+│            ├── services
+│            ├── templates
+│            └── styles
 │
 ├── server
 │    ├── api
 │    │   ├── todo
 │    │   │     ├── dao
-│    │   │     ├── model
-│    │   │     ├── controller
+│    │   │     ├── models
+│    │   │     ├── controllers
 │    │   │     └── routes
 │    │   │
 │    ├── auth     
 │    │   ├── local
 │    │   │
 │    ├── commons  
-│    │   ├── socket
-│    │   └── static  
+│    │   └── static 
+│    │    
 │    │
 │    ├── config   
 │    ├── constants
 │    └── routes
 │    
 └── tests
-     ├── client
-     │   ├── _helpers
-     │   ├── components
-     │   │    └── todo
-     │   │ 
+     ├── client    
      │   └── todo
-     │        ├── dao
-     │        ├── model
-     │        └── routes
+     │        ├── services
+     │        ├── models
+     │        └── services
      │   
      ├── e2e
      │   └── _helpers
@@ -365,8 +311,8 @@ After running ```yo ng-fullstack```, you'll get:
          ├── _helpers
          └── todo
               ├── dao
-              ├── model
-              ├── controller
+              ├── models
+              ├── controllers
               └── routes
 
 ```
