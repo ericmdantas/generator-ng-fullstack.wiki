@@ -4,6 +4,10 @@ First, you'll have to download the generator (if you are on a mac, you may need 
 
     npm i -g generator-ng-fullstack
 
+If you do not have [`Yeoman`](http://yeoman.io/) installed, you will have to run:
+
+    npm install -g yo
+
 Then, you'll have to go to the folder that'll be the root of your application and run:
 
     yo ng-fullstack
