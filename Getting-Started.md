@@ -1,6 +1,6 @@
 The first step is the ensure you have your development environment setup properly. If you do not have [[Node|Getting-Started#using-node]], [[TypeScript | Getting-started#using-typescript]] or [[Go|Getting-Started#using-go]] installed, please see the linked section. 
 
-First, you'll have to download the generator:
+First, you'll have to download the generator (if you are on a mac, you may need to run this as a `sudo` command to avoid permissions errors):
 
     npm i -g generator-ng-fullstack
 
