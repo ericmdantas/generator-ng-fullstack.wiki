@@ -146,3 +146,8 @@ Inside ```server``` folder, run:
 ```
 $ go test ./... -cover -bench .
 ```
+
+#Using TypeScript
+To use Typescript, you will need to ensure you have both TSC (TypeScript Compiler) and Typings (the TypeScript CLI) installed, to install both:
+
+    $ npm install -g typescript-compiler typings
