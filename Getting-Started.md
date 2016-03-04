@@ -1,4 +1,4 @@
-The first step is the ensure you have your development environment setup properly. If you do not have [[Node|Getting-Started#using-node]] or [[Go|Getting-Started#using-go]] installed, please see the linked section. 
+The first step is the ensure you have your development environment setup properly. If you do not have [[Node|Getting-Started#using-node]], [[TypeScript | Getting-started#using-typescript]] or [[Go|Getting-Started#using-go]] installed, please see the linked section. 
 
 First, you'll have to download the generator:
 
