@@ -8,7 +8,7 @@ If you do not have [`Yeoman`](http://yeoman.io/) installed, you will have to run
 
     npm install -g yo
 
-Then, you'll have to go to the folder that'll be the root of your application and run:
+Make Sure you have all the dependancies installed for the technologies youhave selected, we detail these in the sections at the bottom of this page. Then, you'll have to go to the folder that'll be the root of your application and run:
 
     yo ng-fullstack
 
