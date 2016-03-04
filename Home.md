@@ -8,6 +8,8 @@ Generator ng-Fullstack is a project to allow you to rapidly get started with pro
 | Angular 2.x for client (TS)      | go + httprouter + mgo + mongodb;      |   Babel          |
 |  |      |    Typescript          |
 
+For a detailed comparison of the options and trade-offs between them, please visit [this](http://www.dancancro.com/comparison-of-angularjs-application-starters) link.
+
 There are many other generators out there, but they are often out of date and don't reflect the newest technologies. We plan to keep this going strong and updated!
 
 You'll be working with the latest versions of:
