@@ -37,9 +37,13 @@ NB: ng1 and ng2 refer to AngularJS 1.x and AngularJS 2.x respectively.
 
 After answering all the questions, the generator will create all the files the stack needs (the todo application files and deps) and it will start to download the dependencies and devDependencies.
 
-While the dependencies are being installed, you might want to run mongod, so your db is up. To do this, open a new termianl window and run:
+While the dependencies are being installed, you might want to run mongod, so your db is up. If you don't have MongoDB installed, see [here](https://www.mongodb.org/). To do this, open a new terminal window and on Windows run:
 
     $C:\MongoDB\Server\3.2\bin\mongod.exe
+
+on mac run:
+
+    $mongod
 
 Depending on your installation and opperating system, your path may be different, but find the file called mongod.exe and run it, the database should then be set up and listening on port `27017`.
 When the dependencies are ready, you'll be able to run the watcher for file changes and start the server, all you have to do is (in different terminals):
