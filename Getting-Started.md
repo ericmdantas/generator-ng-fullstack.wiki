@@ -4,7 +4,7 @@ First, you'll have to download the generator (if you are on a mac, you may need 
 
     npm i -g generator-ng-fullstack
 
-If you do not have [`Yeoman`](http://yeoman.io/) installed, you will have to run:
+If you do not have [`Yeoman`](http://yeoman.io/) installed, you will have to run (again if you are on a mac, you may need to run this as a `sudo` command to avoid permissions errors):
 
     npm install -g yo
 
