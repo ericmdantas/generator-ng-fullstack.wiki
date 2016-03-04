@@ -49,6 +49,7 @@ Depending on your installation and opperating system, your path may be different
 When the dependencies are ready, you'll be able to run the watcher for file changes and start the server, all you have to do is (in different terminals):
 
 > gulp
+
 > npm start
 
 
