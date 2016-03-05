@@ -23,10 +23,13 @@ So the Client folder contains all the code which the user sees, so the html, css
 
 So in this directory we have:
 
-`Components` <- This is where all of the Angular components are kept controlling what gets shown, these contain references to Styles, Services and Templates
-`Services` <- This is where the Angular Services (ways of sharing data logic between controllers) are kept
-`Styles` <- This is where all of the css is kept to style your pages
-`Templates` <- Html pages with Angular references to show dynamic data
+* `Components` <- This is where all of the Angular components are kept controlling what gets shown, these contain references to Styles, Services and Templates
+
+* `Services` <- This is where the Angular Services (ways of sharing data logic between controllers) are kept
+
+* `Styles` <- This is where all of the css is kept to style your pages
+
+* `Templates` <- Html pages with Angular references to show dynamic data
 
 
 ##Server Side
