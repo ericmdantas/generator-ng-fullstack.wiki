@@ -52,7 +52,7 @@ When the dependencies are ready, you'll be able to run the watcher for file chan
 
 > $ npm start
 
-
+Your ToDo sample app should now be running at [http://localhost:3333/](http://localhost:3333/).
 ### Result:
 When the generator is done, you should find this structure in your project directory:
 
