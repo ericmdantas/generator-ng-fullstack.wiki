@@ -2,15 +2,23 @@ The first step is the ensure you have your development environment setup properl
 
 First, you'll have to download the generator (if you are on a mac, you may need to run this as a `sudo` command to avoid permissions errors):
 
-    npm i -g generator-ng-fullstack
+```shell
+$ npm i -g generator-ng-fullstack
+```
 
 If you do not have [`Yeoman`](http://yeoman.io/) installed, you will have to run (again if you are on a mac, you may need to run this as a `sudo` command to avoid permissions errors):
 
-    npm install -g yo
+```shell
+$ npm install -g yo
+```
 
-Make Sure you have all the dependancies installed for the technologies youhave selected, we detail these in the sections at the bottom of this page. Then, you'll have to go to the folder that'll be the root of your application and run:
+> Make Sure you have all the dependencies installed for the technologies you have selected, we detail these in the sections at the bottom of this page.
 
-    yo ng-fullstack
+Then, you'll have to go to the folder that'll be the root of your application and run:
+
+```shell
+$ yo ng-fullstack
+```
 
 You'll see a few questions, some are for configuration (package.json, readme, badges for travis and coveralls, etc) and others are for the stack you'll work with. To answer the questions, use the up and down arrows on your keyboard and hit enter on your answer. Here are the questions:
 
@@ -37,14 +45,13 @@ NB: ng1 and ng2 refer to AngularJS 1.x and AngularJS 2.x respectively.
 
 After answering all the questions, the generator will create all the files the stack needs (the todo application files and deps) and it will start to download the dependencies and devDependencies.
 
-While the dependencies are being installed, you might want to run mongod, so your db is up. If you don't have MongoDB installed, see [here](https://www.mongodb.org/). To do this, open a new terminal window and on Windows run:
+While the dependencies are being installed, you might want to run mongod, so your db is up. If you don't have MongoDB installed, see [here](https://www.mongodb.org/). To do this, open a new terminal window and run:
 
-    $C:\MongoDB\Server\3.2\bin\mongod.exe
+```shell
+$ mongod
+```
 
-on mac run:
-
-    $mongod
-
+In case you don't have mongoDB set up correctly, take a look [here](https://docs.mongodb.org/manual/tutorial/install-mongodb-on-windows/)
 Depending on your installation and opperating system, your path may be different, but find the file called mongod.exe and run it, the database should then be set up and listening on port `27017`.
 When the dependencies are ready, you'll be able to run the watcher for file changes and start the server, all you have to do is (in different terminals):
 
@@ -53,6 +60,8 @@ When the dependencies are ready, you'll be able to run the watcher for file chan
 > $ npm start
 
 Your ToDo sample app should now be running at [http://localhost:3333/](http://localhost:3333/).
+
+
 ### Result:
 When the generator is done, you should find this structure in your project directory:
 
@@ -133,30 +142,29 @@ You'll need [Go](https://golang.org/) installed. Follow the guidance on that lin
 
 ### Dependencies
 
-Inside ```server``` folder, run:
+Inside `server` folder, run:
 
-```
+```shell
 $ go get
 ```
 
 ### Starting the server
 
-Inside the ```server``` folder, run:
+Inside the `server` folder, run:
 
-```
-$ go build
-$ server
+```shell
+$ go run main.go
 ```
 
 ### Testing
 
-Inside ```server``` folder, run:
+Inside `server` folder, run:
 
-```
+```shell
 $ go test ./... -cover -bench .
 ```
 
 #Using TypeScript
-To use Typescript, you will need to ensure you have both TSC (TypeScript Compiler) and Typings (the TypeScript CLI) installed, to install both:
+To use Typescript, you will need to ensure you have both TSC (TypeScript Compiler) and Typings (the TypeScript Definition Manager) installed, to install both:
 
-    $ npm install -g typescript-compiler typings
+    $ npm install -g typescript typings
