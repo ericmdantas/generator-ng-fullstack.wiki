@@ -1,4 +1,4 @@
-##Welcome To our Wiki Home
+## Welcome to the wiki!
 
 Generator ng-Fullstack is a project to allow you to rapidly get started with prototyping full-stack web applications, with the newest technologies available. Based of [Yeoman](http://yeoman.io/), this is the next generation of full-stack generators. We support the following technology options to allow you to customise your stack (Pick one from each column!).
 
