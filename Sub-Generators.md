@@ -10,6 +10,7 @@ This will create:
 ``` 
 client/dev/person/components/user.ts
 client/dev/person/components/user.html 
+client/dev/person/components/user.css 
 tests/client/person/components/user_test.ts 
 ```
 
@@ -108,6 +109,29 @@ This will create:
 client/dev/next-q/decorator/q-extender.js 
 ```
 
+
+### Module:
+```
+$ yo ng-fullstack:module user --feature family
+```
+
+This will create:
+
+``` 
+client/dev/family/factory/user.ts
+client/dev/family/services/user.ts
+client/dev/family/models/user.ts
+client/dev/family/components/user.ts
+client/dev/family/directives/user.ts
+client/dev/family/styles/user.css
+client/dev/family/templates/user.html
+
+tests/client/family/factory/user_test.ts
+tests/client/family/components/user_test.ts
+tests/client/family/services/user_test.ts
+tests/client/family/models/user_test.ts
+tests/client/family/directives/user_test.ts
+```
 
 ## server
 
