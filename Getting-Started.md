@@ -55,11 +55,15 @@ In case you don't have mongoDB set up correctly, take a look [here](https://docs
 Depending on your installation and opperating system, your path may be different, but find the file called mongod.exe and run it, the database should then be set up and listening on port `27017`.
 When the dependencies are ready, you'll be able to run the watcher for file changes and start the server, all you have to do is (in different terminals):
 
-> $ gulp
+```shell
+$ gulp
+```
 
-> $ npm start
+```shell
+$ npm start
+```
 
-Your ToDo sample app should now be running at [http://localhost:3333/](http://localhost:3333/).
+Your Todo sample app should now be running at [http://localhost:3333/](http://localhost:3333/).
 
 
 ### Result:
