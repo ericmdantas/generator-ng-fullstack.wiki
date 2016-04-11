@@ -165,7 +165,7 @@ $ go run main.go
 Inside `server` folder, run:
 
 ```shell
-$ go test ./... -cover -bench .
+$ go test ./... -cover -bench . -benchmem
 ```
 
 #Using TypeScript
