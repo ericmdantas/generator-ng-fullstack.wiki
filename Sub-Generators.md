@@ -177,7 +177,7 @@ $ gulp test-client
 
 ```
 
-###Server (node):
+###Server (Node):
 
 ```
 
@@ -189,7 +189,7 @@ $ npm run test-server
 
 ```
 
-$ go test ./... -cover -bench .
+$ go test ./... -cover -bench . -benchmem
 
 ```
 
