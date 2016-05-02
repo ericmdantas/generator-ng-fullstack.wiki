@@ -4,7 +4,7 @@ The trouble with full stack generators is that if you are not very familiar with
 
 Firstly let's introduce the app and what it does.
 
-If you have generated an app successfully and then started your database, run `gulp` and `npm start` in that order (all in separate terminal tabs or windows), then [http://localhost:3000](http://localhost:3000) should automatically open in your default browser. Note that in this example, I am using Angular 2 with Node + Express + Mongoose and Typescript (sometimes called the MEANT stack).
+If you have generated an app successfully and then started your database, run `npm run dev` (or `npm start` and `npm run watch` separately), then [http://localhost:3000](http://localhost:3000) should automatically open in your default browser. Note that in this example, I am using Angular 2 with Node + Express + Mongoose and Typescript (sometimes called the MEANT stack).
 
 You should see something like this:
 
