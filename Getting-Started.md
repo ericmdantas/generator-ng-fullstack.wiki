@@ -70,7 +70,7 @@ $ npm start
 $ npm run watch
 ```
 
-Your Todo sample app should now be running at [http://localhost:3000/](http://localhost:3000/).
+Your Todo sample app should now be running at [http://localhost:3333/](http://localhost:3333/).
 
 
 ### Result:
