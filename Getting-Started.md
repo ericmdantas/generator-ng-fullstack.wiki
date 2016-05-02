@@ -63,11 +63,11 @@ $ npm run dev
 Or running gulp and npm start separated:
 
 ```shell
-$ gulp
+$ npm start
 ```
 
 ```shell
-$ npm start
+$ npm run watch
 ```
 
 Your Todo sample app should now be running at [http://localhost:3333/](http://localhost:3333/).
