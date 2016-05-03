@@ -161,7 +161,7 @@ $ go get
 
 ### Starting the server
 
-Inside the `server` folder, run:
+**Step out of your server folder** and from`<your-app>` folder, run:
 
 ```shell
 $ go run main.go
