@@ -9,8 +9,8 @@ This will create:
 
 ``` 
 client/dev/person/components/user.ts
-client/dev/person/components/user.html 
-client/dev/person/components/user.css 
+client/dev/person/templates/user.html 
+client/dev/person/styles/user.css 
 tests/client/person/components/user_test.ts 
 ```
 
