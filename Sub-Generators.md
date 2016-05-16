@@ -171,50 +171,49 @@ server/api/skateboard/model/skatemodel_test.go
 
 ###Client:
 
-```
-
-$ gulp test-client
-
+```shell
+$ npm run test-client
 ```
 
 ###Server (Node):
 
-```
-
+```shell
 $ npm run test-server
-
 ```
 
 ###Server (Go):
 
-```
-
+```shell
 $ go test ./... -cover -bench . -benchmem
-
 ```
 
 ###e2e:
 
-```
-
+```shell
 $ webdriver-manager start
 $ protractor
-
 ```
 
-### Initialize
+### Initialize (fullstack)
 
+```shell
+$ npm run dev
 ```
 
-$ gulp
+### Initialize (client only)
 
+```shell
+$ npm start
 ```
 
+### Initialize (server only)
+
+```shell
+$ npm start
+```
 
 ### Distribution build
 
-```
-
-$ gulp build
-
+```shell
+$ npm run build-dist
 ```
