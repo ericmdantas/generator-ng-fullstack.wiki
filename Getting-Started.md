@@ -178,4 +178,12 @@ $ go test ./... -cover -bench . -benchmem
 #Using TypeScript
 To use Typescript, you will need to ensure you have both TSC (TypeScript Compiler) and Typings (the TypeScript Definition Manager) installed, to install both:
 
-    $ npm install -g typescript typings
+```shell
+$ npm install -g typescript typings
+```
+
+And, install the typings before compiling your code:
+
+```shell
+$ typings install
+```
