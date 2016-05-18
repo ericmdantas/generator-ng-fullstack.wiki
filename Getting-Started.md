@@ -93,9 +93,6 @@ When the generator is done, you should find this structure in your project direc
 │    │   │     ├── controllers
 │    │   │     └── routes
 │    │   │
-│    ├── auth     
-│    │   ├── local
-│    │   │
 │    ├── commons  
 │    │   └── static 
 │    │    
