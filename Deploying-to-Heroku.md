@@ -32,3 +32,5 @@ And access the url you've set up in your Heroku account.
 Here's an working example using `ng-fullstack`:
 
 https://issue-97.herokuapp.com/
+
+> NOTE: make sure you've run `npm run build-dist` before deploying - so you have the distribution version of your app deployed.
