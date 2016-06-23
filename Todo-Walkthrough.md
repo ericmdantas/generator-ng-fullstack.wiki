@@ -36,7 +36,7 @@ So in this directory we have:
 
 On the server side, we have the structure separated and ready to scale. The main points being: 
 
-* `server.js` - The entry point of the server, the one that wires it all together;
+* `server.ts` - The entry point of the server, the one that wires it all together;
 
 * `routes/` - General routes initializer;
 
