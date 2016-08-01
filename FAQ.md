@@ -8,13 +8,17 @@ Sure! Even though the naming suggests it's a fullstack-only generator, there's a
 
 Yup, all you have to do is to select `server` instead of `fullstack` in the questions asked.
 
+#### I'm planning to use the generator as a fullstack app, but I want to serve static through a different, is it possible?
+
+Definitely. There's already an option for you to check if you want the server side to serve the static or not. Then, all you have to do is serve the static through, say, nginx and proxy the `/api` calls to the server.
+
 #### Do you suggest any IDE for development?
 
 Not really. Chose the one you like the most and speeds up the development of your app. I personally use either Atom or Visual Studio Code, but there are other great ones out there.
 
 #### I see you have a HTTPS option, should I trust the certs being used?
 
-No. You should have your own certs. The ones used in this generator are meant to help you setup the enviroment for secure development, like setting cookies in secure mode, and this kind of protection. It also helps you to setup HTTP/2 stuff.
+No. You should have your own certs. The ones used in this generator are meant to help you set up the enviroment for secure development, like setting cookies in secure mode, and this kind of protection. It also helps you to setup HTTP/2 stuff.
 
 #### What's the reasoning behind the "deep" structure chosen for the generator?
 
