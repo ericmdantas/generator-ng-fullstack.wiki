@@ -83,3 +83,7 @@ Most likely no. Node and Go are the main ones now. Rust might be considered some
 #### Any chance we get new framework for the client?
 
 Yes, even though it's not planned yet, React is something we might consider adding.
+
+#### Any chance we get new framework for the server?
+
+Nope, as of right now we made sure to pick the "best" ones out there, so I don't see any additions for a while.
