@@ -87,3 +87,9 @@ Yes, even though it's not planned yet, React is something we might consider addi
 #### Any chance we get new framework for the server?
 
 Nope, as of right now we made sure to pick the "best" ones out there, so I don't see any additions for a while.
+
+#### I want to help, how can I do it?
+
+Oh, that's nice! There's a lot of ways to help: helping others in issues, submiting PRs, adding stuff to the wiki, among many other ways. 
+
+Don't be shy, this project is made by the community, for the community - we're all here to help :smile: 
