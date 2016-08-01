@@ -1,5 +1,9 @@
 Here are some of the most common issues we are aware of that people run into.
 
+#### I can't run `yo ng-fullstack`, I've got a bunch of errors.
+
+Make sure you have the latest version of Node and NPM, if possible.
+
 #### I'm working with typescript in the server and I can't run the app. I keep getting multiple errors.
 
 Make sure you run `typings install` before doing anything else. And then you can run `tsc`, `npm run dev`, `npm start` and so on.
