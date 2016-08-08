@@ -23,3 +23,6 @@ Since Angular2 is in constant change, it's a bit rough to keep up with the test 
 #### I made enough changes, my app is ready to be deployed. What do I do now?
 
 We have a session about deployment for Heroku, [take a look](https://github.com/ericmdantas/generator-ng-fullstack/wiki/Deploying-to-Heroku).
+
+#### I get command yo not found error
+Ensure you have [yo](http://yeoman.io/) globally installed `npm install -g yo`.
