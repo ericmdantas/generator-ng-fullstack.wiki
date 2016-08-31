@@ -5,7 +5,7 @@ Generator ng-Fullstack is a project to allow you to rapidly get started with pro
 | Client        | Server        | Node (Compiler) |
 | :-------------: |:-------------:| :---------------:|
 | Angular 1.x for client (JS)      | node + express + mongoose + mongodb | no compiler  |
-| Angular 2.x for client (TS)      | go + httprouter + mgo + mongodb      |   Babel          |
+| Angular 2.x for client (TS)      | go + echo + mgo + mongodb      |   Babel          |
 | --  |   --   |    Typescript          |
 
 For a detailed comparison of the options and trade-offs between them, please visit [this](http://www.dancancro.com/comparison-of-angularjs-application-starters) link.
