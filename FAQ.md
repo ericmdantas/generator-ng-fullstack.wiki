@@ -1,5 +1,9 @@
 Here are some of the most common issues we are aware of that people run into.
 
+#### What does `ng` in ng-fullstack stands for?
+
+It stands for `next generation`, not `angular`.
+
 #### Can I use this generator for client only applications?
 
 Sure! Even though the naming suggests it's a fullstack-only generator, there's an option to work only with the client side, no server code generated.
