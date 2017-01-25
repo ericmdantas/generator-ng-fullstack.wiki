@@ -1,6 +1,6 @@
 ## Client
 
-### Component:
+#### Component:
 ```
 $ yo ng-fullstack:component user --feature person
 ```
@@ -15,7 +15,7 @@ tests/client/person/components/user_test.ts
 ```
 
 
-### Controller:
+#### Controller:
 ```
 $ yo ng-fullstack:controller doctor --feature medic
 ```
@@ -27,7 +27,7 @@ client/dev/medic/controllers/doctor.js
 tests/client/medic/controllers/doctor_test.js 
 ```
 
-### Directive
+#### Directive
 
 ```
 $ yo ng-fullstack:directive i-toggle-stuff --feature common
@@ -41,7 +41,7 @@ tests/client/common/directives/i-toggle-stuff_test.js
 ```
 
 
-### Service
+#### Service
 
 ```
 $ yo ng-fullstack:service http-parser --feature lib
@@ -55,7 +55,7 @@ tests/client/lib/services/http-parser_test.js
 ```
 
 
-### Filter
+#### Filter
 
 ```
 $ yo ng-fullstack:filter myFilter --feature common
@@ -70,7 +70,7 @@ tests/client/common/filters/myFilter_test.js
 
 
 
-### Factory
+#### Factory
 
 ```
 $ yo ng-fullstack:factory student --feature school
@@ -84,7 +84,7 @@ tests/client/school/factory/student_test.js
 ```
 
 
-### Resource
+#### Resource
 
 ```
 $ yo ng-fullstack:resource clazz --feature clazz
@@ -97,7 +97,7 @@ client/dev/clazz/resource/clazz.js
 ```
 
 
-### Decorator
+#### Decorator
 
 ```
 $ yo ng-fullstack:decorator q-extender --feature next-q
@@ -110,7 +110,7 @@ client/dev/next-q/decorator/q-extender.js
 ```
 
 
-### Module:
+#### Module:
 ```
 $ yo ng-fullstack:module user --feature family
 ```
@@ -135,7 +135,7 @@ tests/client/family/directives/user_test.ts
 
 ## server
 
-### endpoint:
+#### endpoint:
 
 ```
 
@@ -169,50 +169,50 @@ server/api/skateboard/model/skatemodel_test.go
 
 ## Tests
 
-###Client:
+####Client:
 
 ```shell
 $ npm run test-client
 ```
 
-###Server (Node):
+####Server (Node):
 
 ```shell
 $ npm run test-server
 ```
 
-###Server (Go):
+####Server (Go):
 
 ```shell
 $ go test ./... -cover -bench . -benchmem
 ```
 
-###e2e:
+####e2e:
 
 ```shell
 $ webdriver-manager start
 $ protractor
 ```
 
-### Initialize (fullstack)
+#### Initialize (fullstack)
 
 ```shell
 $ npm run dev
 ```
 
-### Initialize (client only)
+#### Initialize (client only)
 
 ```shell
 $ npm start
 ```
 
-### Initialize (server only)
+#### Initialize (server only)
 
 ```shell
 $ npm start
 ```
 
-### Distribution build
+#### Distribution build
 
 ```shell
 $ npm run build-dist
