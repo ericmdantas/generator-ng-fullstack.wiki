@@ -12,6 +12,8 @@ Head to your MongoDB host, create a DB, a user and a password. Save the generate
 
 Go back to Heroku, create two `config vars` (enviroment variables), one named `NODE_ENV` and the other named `MONGOHQ_URL` or `MONGOLAB_URI` (depending on what host you chose). For `NODE_ENV`, give the value `production`. For `MONGOHQ_URL` or `MONGOLAB_URI`, give the full uri to access your DB, for example: `mongodb://<dbuser>:<dbpassword>@SOMEWHERE:SOME_PORT/<dbname>`.
 
+> Note: If you're using NewRelic, you'll also have to create two other variables: `NEW_RELIC_APP_NAME` and `NEW_RELIC_LICENSE_KEY`
+
 Now, using the Heroku toolbelt, run `heroku create` - that'll create the repositories in heroku for you (git repositories). Note that you can also use `heroku git:remote -a NAME_OF_APP_HERE` to create a repo for an already existing app.
 
 Lastly, but not leastly, commit everything you have:
