@@ -19,6 +19,18 @@ client/dev/person/styles/user.css
 tests/client/person/components/user_test.ts 
 ```
 
+#### Model:
+```
+$ yo ng-fullstack:model doctor --feature medic
+```
+
+This will create:
+
+``` 
+client/dev/medic/models/doctor.js 
+tests/client/medic/models/doctor_test.js 
+```
+
 
 #### Controller:
 ```
