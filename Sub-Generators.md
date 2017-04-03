@@ -1,8 +1,3 @@
-Tired of typing `yo ng-fullstack:this and that`? 
-
-Give https://github.com/ericmdantas/ngf a try. It's meant to reduce to more than half the amount of stuff you type to get your project going.
-
-
 ## Client
 
 #### Component:
