@@ -27,6 +27,18 @@ tests/client/medic/models/doctor_test.js
 ```
 
 
+#### View:
+```
+$ yo ng-fullstack:view dashboard --feature medic
+```
+
+This will create:
+
+``` 
+client/dev/medic/templates/dashboard.html
+```
+
+
 #### Controller:
 ```
 $ yo ng-fullstack:controller doctor --feature medic
