@@ -172,7 +172,8 @@ Inside `server` folder, run:
 $ go test ./... -cover -bench . -benchmem
 ```
 
-#Using TypeScript
+# Using TypeScript
+
 To use Typescript, you will need to ensure you have both TSC (TypeScript Compiler) and Typings (the TypeScript Definition Manager) installed, to install both:
 
 ```shell
