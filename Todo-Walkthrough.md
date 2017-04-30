@@ -1,6 +1,6 @@
 The trouble with full stack generators is that if you are not very familiar with the stack you have built, it can be tricky to follow through the code logic and understand how to adapt the starter app to your own needs. To overcome that hurdle, this walkthrough will step through the main functionality of this app and highlight the main areas of interest.
 
-#Intro
+# Intro
 
 Firstly let's introduce the app and what it does.
 
@@ -12,10 +12,11 @@ You should see something like this:
 
 Note that it won't show any data until you type something in and press `+` or hit enter. Click an item and it will disappear. The data is persistent, so open two windows and you'll see both lists update. Restart the browser and the same items are still there - MongoDB is working!
 
-#The Code
+# The Code
+
 I am going to try not to get into too much detail about how the core technologies actually work, rather focus on the way the generator has structured these technologies. It is all fairly standard, so if you are familiar with MEAN (or whichever structure you have selected) stack applications, then you may not need this. 
 
-##Client Side
+## Client Side
 
 So the Client folder contains all the code which the user sees, so the html, css and angular code. Our Todo app is very simple so fortunately, there isn't a huge amount to cover here. 
 
@@ -32,7 +33,7 @@ So in this directory we have:
 * `templates/` - Html pages with Angular references to show dynamic data.
 
 
-##Server Side
+## Server Side
 
 On the server side, we have the structure separated and ready to scale. The main points being: 
 
