@@ -12,7 +12,7 @@ $ yo ng-fullstack:component people_cmp --feature person
 $ ngf g cmp people_cmp --ft person
 ```
 
-But it'll also allow you to do some more complicated things, like creating multiple types and its files:
+It'll also allow you to do some more complicated things, like creating multiple types and its files:
 
 ```shell
 $ ngf g [mde,cmp,dct] [people_model,people_cmp,people_dir] --ft person
