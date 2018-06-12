@@ -26,3 +26,6 @@ We have a session about deployment for Heroku, [take a look](https://github.com/
 
 #### I get command yo not found error
 Ensure you have [yo](http://yeoman.io/) globally installed `npm install -g yo`.
+
+#### Should I use `yo ng-fullstack` or `ngf` to create my projects?
+It's up to you, really. I personally use `ngf` - it makes my job faster and simpler.
